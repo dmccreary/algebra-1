@@ -180,7 +180,7 @@ Test your understanding of factoring techniques and solving equations by factori
 
     **Concept Tested:** Factoring Trinomials
 
-    **See:** [Factoring ax² + bx + c](index.md#factoring-ax2--bx--c-when-a--1)
+    **See:** [Factoring ax² + bx + c](index.md#factoring-ax2-bx-c-when-a-1)
 
 ---
 

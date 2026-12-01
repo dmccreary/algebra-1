@@ -1,11 +1,13 @@
 ---
 title: "Algebra I: An Interactive Intelligent Textbook"
 description: Introduction to Algebra for junior high or high school students with extensive interactive MicroSims.
-image: /img/cover.png
+image: img/cover.png
 og:image: /img/cover.png
 twitter:image: /img/cover.png
 hide:
     toc
+social:
+  cards: false
 ---
 <style>
 .md-content__inner h1 {display: none !important;}

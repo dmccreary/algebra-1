@@ -90,7 +90,7 @@ Test your understanding of linear inequalities, compound inequalities, and absol
 
     **Concept Tested:** Absolute Value Inequalities
 
-    **See:** [Less Than Type: |x| < a](index.md#less-than-type-x--a)
+    **See:** [Less Than Type: |x| < a](index.md#less-than-type-x-a)
 
 ---
 
@@ -126,7 +126,7 @@ Test your understanding of linear inequalities, compound inequalities, and absol
 
     **Concept Tested:** Absolute Value Inequalities
 
-    **See:** [Greater Than Type: |x| > a](index.md#greater-than-type-x--a)
+    **See:** [Greater Than Type: |x| > a](index.md#greater-than-type-x-a)
 
 ---
 

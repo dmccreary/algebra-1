@@ -144,7 +144,7 @@ Test your understanding of exponential growth and decay, exponential functions, 
 
     **Concept Tested:** Compound Interest / Applications
 
-    **See:** [Compound Interest Examples](index.md#compound-interest-examples)
+    **See:** [Compound Interest Examples](index.md#compound-interest)
 
 ---
 

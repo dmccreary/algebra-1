@@ -1,10 +1,12 @@
 ---
 title: "List of MicroSims for Algebra I"
 description: "A list of all the MicroSims used in the Algebra I course"
-image: /sims/index-screen-image.png
+image: sims/index-screen-image.png
 og:image: /sims/index-screen-image.png
 hide:
     toc
+social:
+  cards: false
 ---
 
 # List of MicroSims for Algebra I

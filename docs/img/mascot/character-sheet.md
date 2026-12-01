@@ -48,7 +48,8 @@ content involving Sage must use this description as its source of truth.
 | Encouraging | `encouraging.png` | Difficult content |
 | Celebration | `celebration.png` | Achievements and chapter endings |
 
-See [`image-prompts.md`](image-prompts.md) for reproducible pose prompts.
+See `image-prompts.md` (author-only scratch file, excluded from the
+published site) for reproducible pose prompts.
 
 ## Why This Mascot
 

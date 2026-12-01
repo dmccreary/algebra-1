@@ -36,7 +36,7 @@ Test your understanding of number systems, their properties, and fundamental mat
 
     **Concept Tested:** Commutative Property
 
-    **See:** [Commutative Property](index.md#commutative-property)
+    **See:** [Commutative Property](index.md#commutative-property-order-doesnt-matter)
 
 ---
 
@@ -54,7 +54,7 @@ Test your understanding of number systems, their properties, and fundamental mat
 
     **Concept Tested:** Absolute Value
 
-    **See:** [Absolute Value](index.md#absolute-value)
+    **See:** [Absolute Value](index.md#absolute-value-distance-from-zero)
 
 ---
 
@@ -72,7 +72,7 @@ Test your understanding of number systems, their properties, and fundamental mat
 
     **Concept Tested:** Rational Numbers
 
-    **See:** [Rational Numbers](index.md#rational-numbers)
+    **See:** [Rational Numbers](index.md#rational-numbers-beyond-whole-values)
 
 ---
 
@@ -108,7 +108,7 @@ Test your understanding of number systems, their properties, and fundamental mat
 
     **Concept Tested:** Identity Property
 
-    **See:** [Identity Property](index.md#identity-property)
+    **See:** [Identity Property](index.md#identity-properties-the-do-nothing-numbers)
 
 ---
 
@@ -126,7 +126,7 @@ Test your understanding of number systems, their properties, and fundamental mat
 
     **Concept Tested:** Associative Property
 
-    **See:** [Associative Property](index.md#associative-property)
+    **See:** [Associative Property](index.md#associative-property-grouping-doesnt-matter)
 
 ---
 
@@ -144,7 +144,7 @@ Test your understanding of number systems, their properties, and fundamental mat
 
     **Concept Tested:** Number Line
 
-    **See:** [Number Line](index.md#number-line)
+    **See:** [Number Line](index.md#the-number-line-a-visual-tool)
 
 ---
 
@@ -162,7 +162,7 @@ Test your understanding of number systems, their properties, and fundamental mat
 
     **Concept Tested:** Inverse Property
 
-    **See:** [Inverse Property](index.md#inverse-property)
+    **See:** [Inverse Property](index.md#inverse-properties-getting-back-to-identity)
 
 ---
 

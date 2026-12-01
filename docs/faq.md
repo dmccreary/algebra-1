@@ -234,7 +234,7 @@ Like terms can be combined by adding or subtracting their coefficients:
 - $4x + 7x - 2x = 9x$
 - $3x^2 + 5x - 2x^2 + x = x^2 + 6x$
 
-Combining like terms is a fundamental simplification technique used throughout algebra. See [Chapter 1: Foundations of Algebra](chapters/01-foundations-of-algebra/index.md#combining-like-terms).
+Combining like terms is a fundamental simplification technique used throughout algebra. See [Chapter 1: Foundations of Algebra](chapters/01-foundations-of-algebra/index.md#combining-like-terms-simplifying-by-adding).
 
 ### What is a polynomial?
 
@@ -425,7 +425,7 @@ The vertex is important for:
 - Understanding the axis of symmetry (vertical line through vertex)
 - Solving optimization problems
 
-Learn more in [Chapter 11: Quadratic Functions and Equations](chapters/11-quadratic-functions-and-equations/index.md#graphing-quadratics).
+Learn more in [Chapter 11: Quadratic Functions and Equations](chapters/11-quadratic-functions-and-equations/index.md#graphing-quadratic-functions).
 
 ## Technical Detail Questions
 
@@ -1416,7 +1416,7 @@ Exponential: "Multiply by the same factor repeatedly"
 - Exponential growth eventually outpaces any linear growth
 - This is why compound interest is so powerful over time
 
-Learn more in [Chapter 12: Exponential Functions](chapters/12-exponential-functions/index.md#comparing-linear-and-exponential).
+Learn more in [Chapter 12: Exponential Functions](chapters/12-exponential-functions/index.md#comparing-linear-and-exponential-functions).
 
 ### What is a piecewise function and when would I use one?
 

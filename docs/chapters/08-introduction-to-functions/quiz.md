@@ -54,7 +54,7 @@ Test your understanding of functions, function notation, domain and range, and t
 
     **Concept Tested:** Relation / Function Definition
 
-    **See:** [Relations and Functions](index.md#relations-and-functions)
+    **See:** [Relations and Functions](index.md#relations-vs-functions)
 
 ---
 

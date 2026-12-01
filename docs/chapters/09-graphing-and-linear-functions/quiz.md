@@ -54,7 +54,7 @@ Test your understanding of graphing linear functions, slope, intercepts, and lin
 
     **Concept Tested:** Slope of Horizontal and Vertical Lines
 
-    **See:** [Special Cases](index.md#horizontal-and-vertical-lines)
+    **See:** [Special Cases](index.md#special-cases-horizontal-and-vertical-lines)
 
 ---
 
@@ -72,7 +72,7 @@ Test your understanding of graphing linear functions, slope, intercepts, and lin
 
     **Concept Tested:** Y-Intercept / Slope-Intercept Form
 
-    **See:** [Slope-Intercept Form](index.md#slope-intercept-form-y--mx--b)
+    **See:** [Slope-Intercept Form](index.md#slope-intercept-form)
 
 ---
 
@@ -90,7 +90,7 @@ Test your understanding of graphing linear functions, slope, intercepts, and lin
 
     **Concept Tested:** Standard Form
 
-    **See:** [Standard Form](index.md#standard-form-ax--by--c)
+    **See:** [Standard Form](index.md#standard-form)
 
 ---
 
@@ -162,7 +162,7 @@ Test your understanding of graphing linear functions, slope, intercepts, and lin
 
     **Concept Tested:** X-Intercept / Intercepts
 
-    **See:** [Finding Intercepts](index.md#finding-intercepts)
+    **See:** [Finding Intercepts](index.md#intercepts)
 
 ---
 
@@ -180,6 +180,6 @@ Test your understanding of graphing linear functions, slope, intercepts, and lin
 
     **Concept Tested:** Linear Models / Applications
 
-    **See:** [Linear Models and Applications](index.md#linear-models-and-applications)
+    **See:** [Linear Models and Applications](index.md#applications-of-linear-functions)
 
 ---

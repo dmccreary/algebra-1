@@ -2,7 +2,7 @@
 title: "Exponent Types Interactive Explorer"
 description: "Explore how different types of exponents (positive, zero, negative) affect the value of powers."
 quality_score: 95
-image: /sims/exponent-types-interactive-explorer/exponent-types-interactive-explorer.png
+image: sims/exponent-types-interactive-explorer/exponent-types-interactive-explorer.png
 og:image: /sims/exponent-types-interactive-explorer/exponent-types-interactive-explorer.png
 twitter:image: /sims/exponent-types-interactive-explorer/exponent-types-interactive-explorer.png
 social:
