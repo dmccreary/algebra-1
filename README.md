@@ -3,6 +3,7 @@
 [![License: CC BY-NC-SA 4.0](https://img.shields.io/badge/License-CC%20BY--NC--SA%204.0-lightgrey.svg)](https://creativecommons.org/licenses/by-nc-sa/4.0/)
 [![MkDocs](https://img.shields.io/badge/docs-mkdocs-blue)](https://www.mkdocs.org/)
 [![Material for MkDocs](https://img.shields.io/badge/theme-material-blue)](https://squidfunk.github.io/mkdocs-material/)
+[![Zensical](https://img.shields.io/badge/Also%20builds%20with-Zensical-1a1a2e)](https://zensical.org)
 
 An interactive, AI-assisted Algebra I textbook designed for junior high and high school students (Grades 8-10). This intelligent textbook features a comprehensive learning graph with 200 interconnected concepts, interactive MicroSims, and structured chapter content aligned with Common Core State Standards.
 
@@ -53,11 +54,13 @@ An interactive, AI-assisted Algebra I textbook designed for junior high and high
    ```bash
    pip install mkdocs
    pip install mkdocs-material
+   pip install zensical   # also builds with Zensical, the Rust-based successor to MkDocs
    ```
 
 3. Serve the site locally:
    ```bash
    mkdocs serve
+   # or: zensical serve
    ```
 
 4. Open your browser to `http://127.0.0.1:8000`
@@ -113,6 +116,7 @@ Run the development server with live reload:
 
 ```bash
 mkdocs serve
+# or: zensical serve
 ```
 
 The site will automatically rebuild when you make changes to the source files.
@@ -141,19 +145,16 @@ Generate the static HTML site:
 
 ```bash
 mkdocs build
+# or: zensical build -s
 ```
 
 The built site will be in the `site/` directory.
 
 ### Deploy to GitHub Pages
 
-Deploy the site to GitHub Pages:
-
-```bash
-mkdocs gh-deploy
-```
-
-This command builds the site and pushes it to the `gh-pages` branch.
+Every push to `main` builds and deploys automatically via
+[`.github/workflows/docs.yml`](.github/workflows/docs.yml) (GitHub Actions →
+GitHub Pages). There is no manual deploy step.
 
 ## Project Structure
 
@@ -191,6 +192,7 @@ algebra-1/
 
 - **[MkDocs](https://www.mkdocs.org/)** (1.5+) - Static site generator for project documentation
 - **[Material for MkDocs](https://squidfunk.github.io/mkdocs-material/)** - Modern, responsive theme with advanced features
+- **[Zensical](https://zensical.org)** — the Rust-based successor to MkDocs, built by the Material for MkDocs team, which this project also builds with
 - **[Python](https://www.python.org/)** (3.8+) - Programming language for MkDocs
 
 ### JavaScript Libraries
@@ -272,6 +274,7 @@ This project is made possible by the following open-source software and communit
 
 - **MkDocs Team** - For creating an excellent static site generator
 - **Martin Donath** - For the beautiful Material for MkDocs theme
+- **[Zensical](https://zensical.org)** — the Rust-based successor to MkDocs, built by the Material for MkDocs team, which this project also builds with
 - **Python Software Foundation** - For the Python programming language
 
 ### JavaScript Libraries
